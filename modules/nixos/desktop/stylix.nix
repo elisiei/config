@@ -4,7 +4,7 @@
     enable = true;
     enableReleaseChecks = false;
 
-    base16Scheme = ./corduroy.yaml;
+    base16Scheme = ./gruvbox.yaml;
     polarity = "dark";
 
     targets = {

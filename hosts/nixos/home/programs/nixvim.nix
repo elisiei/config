@@ -117,6 +117,13 @@ in
           zls.enable = true;
           gopls.enable = true;
           ts_ls.enable = true;
+          vls = {
+            enable = true;
+            package = null;
+            cmd = [ "v" "ls" ];
+            filetypes = [ "v" "vlang" ];
+            rootMarkers = [ "v.mod" ".git" ];
+          };
         };
         keymaps = {
           lspBuf = {
@@ -148,6 +155,7 @@ in
             bash = [ "shfmt" ];
             zig = [ "zigfmt" ];
             go = [ "gofmt" ];
+            v = [ "v_fmt" ];
             javascript = [ "prettierd" "prettier" ];
             javascriptreact = [ "prettierd" "prettier" ];
             typescript = [ "prettierd" "prettier" ];
@@ -155,6 +163,13 @@ in
             json = [ "prettierd" "prettier" ];
             html = [ "prettierd" "prettier" ];
             css = [ "prettierd" "prettier" ];
+          };
+          formatters = {
+            v_fmt = {
+              command = "v";
+              args = [ "fmt" "-w" "$FILENAME" ];
+              stdin = false;
+            };
           };
         };
       };
@@ -175,6 +190,7 @@ in
       typescript-language-server
       prettierd
       prettier
+      vlang
     ];
   };
 }

@@ -6,6 +6,7 @@
     ./programs/git.nix
     ./programs/gpg.nix
     ./programs/ssh.nix
+    ./programs/direnv.nix
     ./programs/fish.nix
     ./programs/nixvim.nix
     ./programs/librewolf.nix
